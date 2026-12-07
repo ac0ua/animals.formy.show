@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# User-uploaded media
+uploads/
+
+# Environment & local secrets
+.env
+.env.local
+.env.*.local
+api/config.local.php
+.ftp-deploy.json
+.ftp-deploy-manifest.json
